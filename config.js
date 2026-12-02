@@ -7,7 +7,7 @@ window.INVITE = {
   engagementTime: "7pm onwards",   // display text, e.g. "11:00 AM"
   venueName: "Golden Bliss By Kapoor Palace",
   venueAddress: "The Castle By Kapoor Palace, Ambala Hisar Road, Rupu Majra, Ambala-134003, Haryana",
-  googleMapsLink: "https://maps.app.goo.gl/eUmoCtbteZVQndqS9",  // if left as placeholder, a Maps search of venue + address is used
+  googleMapsLink: "https://maps.app.goo.gl/5WVVmCQiR6SkgMWW9?g_st=ic",  // if left as placeholder, a Maps search of venue + address is used
   groomFamily: "KUKREJA FAMILY",         // use \n for line breaks
   brideFamily: "PAHWA FAMILY",
   // Family members: leave any field blank to hide it from the invitation.
@@ -16,7 +16,7 @@ window.INVITE = {
   groomMotherName: "Anu Kukreja",
   groomSiblingName: "Sakshi Malhotra",
   groomInLawName: "Divanshu Malhotra",
-  groomNiece: "",
+  groomNiece: "Yashvi",
   brideFatherName: "Anil Pahwa",
   brideMotherName: "Anju Pahwa",
   brideSiblingName: "Raghav Pahwa",
