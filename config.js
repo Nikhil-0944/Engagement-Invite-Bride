@@ -11,7 +11,7 @@ window.INVITE = {
   groomFamily: "KUKREJA FAMILY",         // use \n for line breaks
   brideFamily: "PAHWA FAMILY",
   // Family members: leave any field blank to hide it from the invitation.
-  groomGrandFatherName: "C.R. Kashyap",
+  /* groomGrandFatherName: "C.R. Kashyap",
   groomFatherName: "Rajesh Kukreja",
   groomMotherName: "Anu Kukreja",
   groomSiblingName: "Sakshi Malhotra",
@@ -20,7 +20,7 @@ window.INVITE = {
   brideFatherName: "Anil Pahwa",
   brideMotherName: "Anju Pahwa",
   brideSiblingName: "Raghav Pahwa",
-  brideInLawName: "Ganisha Arora",
+  brideInLawName: "Ganisha Arora",*/
 
   // Countdown target. ISO 8601 WITH timezone offset so it is correct for every visitor,
   // e.g. India: "2027-02-14T11:00:00+05:30". Leave "" to show dashes.
