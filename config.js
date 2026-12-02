@@ -16,7 +16,7 @@ window.INVITE = {
   groomMotherName: "Anu Kukreja",
   groomSiblingName: "Sakshi Malhotra",
   groomInLawName: "Divanshu Malhotra",
-  girl: "",
+  groomNiece: "",
   brideFatherName: "Anil Pahwa",
   brideMotherName: "Anju Pahwa",
   brideSiblingName: "Raghav Pahwa",
