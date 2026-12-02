@@ -14,10 +14,11 @@ window.INVITE = {
   groomGrandFatherName: "C.R. Kashyap",
   groomFatherName: "Rajesh Kukreja",
   groomMotherName: "Anu Kukreja",
-  groomSiblingName: "Sakshi Kukreja",
+  groomSiblingName: "Sakshi Malhotra",
   groomInLawName: "Divanshu Malhotra",
+  girl: "",
   brideFatherName: "Anil Pahwa",
-  brideMotherName: "Anju Bala",
+  brideMotherName: "Anju Pahwa",
   brideSiblingName: "Raghav Pahwa",
   brideInLawName: "Ganisha Arora",
 
